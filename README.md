@@ -15,43 +15,36 @@ Here is my PCB! This PCB was designed in KiCAD.
 
 Schematic:
 
-<img width="3508" height="2480" alt="image" src="https://github.com/user-attachments/assets/7dd0c605-c366-4a94-9c74-cea02f5d6d1d" />
+<img width="1428" height="1016" alt="image" src="https://github.com/user-attachments/assets/9f83f613-9490-4f76-b95d-1f5a7e65a26b" />
 
 Top View (3d render):
 
-<img width="562" height="582" alt="image" src="https://github.com/user-attachments/assets/e36d27a2-5ac2-4095-b526-1fc7dd34bf98" />
+<img width="960" height="986" alt="image" src="https://github.com/user-attachments/assets/a3e0fe2f-d95b-48b7-9ba6-e89a5ecfcc83" />
 
 Bottom View (3d render):
 
-<img width="598" height="596" alt="image" src="https://github.com/user-attachments/assets/9c4dd236-d2da-4052-b6d5-1894cbeb4c42" />
+<img width="1320" height="1228" alt="image" src="https://github.com/user-attachments/assets/c9844d41-6924-43aa-9e34-124fc1f5faec" />
 
 PCB Design:
 
-<img width="832" height="870" alt="image" src="https://github.com/user-attachments/assets/c99aa2f6-5e37-4e13-ade3-791ec1a67f69" />
+<img width="934" height="936" alt="image" src="https://github.com/user-attachments/assets/6cf7a134-a65d-4656-9a08-96505c237150" />
 
 First Layer: 
 
-<img width="852" height="886" alt="image" src="https://github.com/user-attachments/assets/6b5f12bd-bdea-4d57-b88d-115503c1a9a2" />
+<img width="792" height="798" alt="image" src="https://github.com/user-attachments/assets/101e8c59-7586-49e2-9931-965f60bea510" />
 
 Second Layer:
 
-<img width="854" height="890" alt="image" src="https://github.com/user-attachments/assets/bf4da11f-c86e-4d0b-8ffd-88ca5f30dc9d" />
+<img width="790" height="796" alt="image" src="https://github.com/user-attachments/assets/6188a4e5-ec0c-485d-9ea8-1810b15f7b05" />
 
 Third Layer: 
 
-<img width="870" height="876" alt="image" src="https://github.com/user-attachments/assets/9b267dca-309f-4815-bfa1-3fa5bee36cde" />
+<img width="796" height="794" alt="image" src="https://github.com/user-attachments/assets/e735a1dc-4d2b-400e-92a0-b5ddff38c970" />
 
 Fourth Layer: 
 
-<img width="888" height="948" alt="image" src="https://github.com/user-attachments/assets/6e843784-c247-40f6-88b5-237b76c85cb1" />
+<img width="798" height="810" alt="image" src="https://github.com/user-attachments/assets/8a4491d5-8fae-4c79-9767-bd9611318865" />
 
-Fifth Layer:
-
-<img width="930" height="954" alt="image" src="https://github.com/user-attachments/assets/c11ddeb6-716b-4b12-896a-de950f720a23" />
-
-Sixth Layer:
-
-<img width="882" height="916" alt="image" src="https://github.com/user-attachments/assets/a5ae0d89-2dba-49f7-ae38-f8c3b1da8a66" />
 
 ### Layer Stackup
 The board contains 6 layers. The purpose of all layers listed below.
@@ -61,15 +54,19 @@ The board contains 6 layers. The purpose of all layers listed below.
 | 1 | Main routing layer |
 | 2 | First ground layer for reference and signal separation |
 | 3 | Second ground layer for reference and signal separation |
-| 4 | Main Power Routing Layer |
-| 5 | Third ground layer for reference and signal separation |
-| 6 | Overflow routing layer |
+| 4 | Main Power and Overflow signal routing layer |
 ### Flashing Instructions
 Here are steps to flash a file to the MCU! 
 1. Hold down the BOOTSEL button (the only button on the board) while plugging the board into your computer via USBC
 2. The board will show up as a USB mass storage device
 3. Compile your .uf2 binary file through external methods (C/C++ SDK, MicroPython, CircuitPython, etc)
 4. Drag your compiled .uf2 file onto the drive. The board should automatically reboot and run the newly uploaded firmware!
+
+## Firmware
+So, as you can probably see in this GitHub repo, there is a firmware folder. If you actually look at the code, you will see that it is very basic. My goal will be to slowly improve the firmware over time and add more and more, until it becomes fully fledged. 
+Flashing instructions are (probably not smartly) kept above this. The .uf2 file mentioned is both deep in the firmware folder, but is also in easy access in the production folder.
+The firmware uses/changes listed below:
+v0.1 (starting): Blinks led for 0.1 second every 0.1 second when powered
 
 ## BOM
 
