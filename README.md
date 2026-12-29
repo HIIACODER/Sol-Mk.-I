@@ -65,9 +65,9 @@ Here are steps to flash a file to the MCU!
 ## Firmware
 So, as you can probably see in this GitHub repo, there is a firmware folder. If you actually look at the code, you will see that it is very basic. My goal will be to slowly improve the firmware over time and add more and more, until it becomes fully fledged. 
 Flashing instructions are (probably not smartly) kept above this. The .uf2 file mentioned is both deep in the firmware folder, but is also in easy access in the production folder.
-Currently, what it uses is a button with 3.3v on one side, and GPIO pin 5 on the other. There is also an LED connected to a 330 ohm resistor connected to 3.3v, all in series. the anode of the LED is connected to GPIO pin 4. when the button is pressed, the GPIO pin 5 is put high, and when it detects that, it puts GPIO pin 4 low every 200 ms, showing a flashing motion.
-There will also be the inbuilt LED on GPIO pin 25 put low (turning the LED on) whenever the mcu is on.
-
+Currently, 
+The firmware uses/changes listed below:
+v0.1 (starting): Blinks led for 0.1 second every 0.1 second when powered
 
 ## BOM
 
